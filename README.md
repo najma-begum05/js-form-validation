@@ -17,3 +17,6 @@ Loops
 Multiple reusable functions
 GitHub – Version control
 Netlify – Live deployment
+🚀 Live Demo
+🔗 Netlify Live Link:
+https://js-form-validation-najma.netlify.app/
